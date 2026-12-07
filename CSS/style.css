@@ -203,10 +203,19 @@ img {
     margin: 0 0 10px;
 }
 
+.about-text h4 {
+    font-size: 18px;
+    margin: 0 0 10px;
+}
+
 .about-text p {
     margin: 0 0 8px;
 }
 
+.about-text h5 {
+    font-size: 14px;
+    margin: 0 0 10px;
+}
 
 .skill-list {
     display: flex;
